@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.5.2",
+    "pg": "^8.16.3"
+  }
+}
